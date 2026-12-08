@@ -1,6 +1,5 @@
 .env
 .env.*
-output/
 .venv/
 __pycache__/
 *.pyc
