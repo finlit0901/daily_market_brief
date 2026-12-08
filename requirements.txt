@@ -1,0 +1,6 @@
+openai>=1.95,<3
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5
+python-dotenv>=1,<2
+pydantic>=2.8,<3
+tzdata>=2023.3
